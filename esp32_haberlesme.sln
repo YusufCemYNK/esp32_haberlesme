@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "esp32_haberlesme", "esp32_haberlesme.csproj", "{4CB80736-3D2B-4AE0-A09F-5B3AA020B0E4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4CB80736-3D2B-4AE0-A09F-5B3AA020B0E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4CB80736-3D2B-4AE0-A09F-5B3AA020B0E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4CB80736-3D2B-4AE0-A09F-5B3AA020B0E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4CB80736-3D2B-4AE0-A09F-5B3AA020B0E4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8AAE3C49-E6B8-461F-BDDE-E96588DC7F58}
+	EndGlobalSection
+EndGlobal
